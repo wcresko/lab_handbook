@@ -52,6 +52,8 @@ New lab members should:
 2. Complete all required safety training (see @sec-lab-safety)
 3. Meet with your supervisor to discuss your project
 4. Familiarize yourself with relevant protocols for your research
+5. Ask Bill to add you to the lab's Microsoft Teams, where questions and announcements go
+6. Work through the [day-one checklist](https://wcresko.github.io/lab_computing/skills/day_one.html) for computer accounts and software
 
 ---
 

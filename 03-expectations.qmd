@@ -89,6 +89,21 @@ If contributions were equivalent, then co-authors can be:
 When using co-first authors or other non-standard arrangements, this should be explicitly stated in the manuscript.
 :::
 
+## Data Backups {#sec-data-backups}
+
+Keep at least one backup of your data on separate hardware from the original, and preferably in a different building. A second copy on the same server or drive is not a backup, because one failure can take out both.
+
+::: {.callout-important}
+## Why This Matters
+
+In December 2018, a power shutdown knocked out a storage unit that held both our lab's data and part of its backups. We got everything back, but for a while both were offline together.
+:::
+
+- Know where the second copy of your data is, and check now and then that you can open files from it
+- Tell the lab manager before you move or delete the only copy of anything
+
+For where each kind of file should live, see [Data management](https://wcresko.github.io/lab_computing/learn/data_management.html) on the lab's computing site.
+
 ## Communication and Collaboration
 
 - Attend and participate in lab meetings
